@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W G BAUERMANN LTDA</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: #ffffffd9;
+            backdrop-filter: blur(6px);
+            padding: 15px 25px;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            font-weight: bold;
+        }
+        nav a {
+            color: #333;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+        nav a:hover { color: #007bff; }
+
+        /* GENERAL SECTIONS */
+        section {
+            padding: 90px 8% 70px;
+        }
+
+        .title {
+            font-size: 32px;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        /* HERO FIXED */
+        .hero {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1568992687947-868a62a9f521?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.40); /* СТАЛО СВЕТЛЕЕ */
+        }
+        .hero-content {
+            position: relative;
+            max-width: 900px;
+            padding: 20px;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.7); /* ТЕНЬ ДЛЯ ЧЁТКОСТИ */
+        }
+        .hero h1 {
+            font-size: 54px; /* Чуть крупнее */
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+        .hero h2 {
+            font-size: 22px;
+            font-weight: 300;
+            line-height: 1.7;
+        }
+
+        /* GRID */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        /* CONTACT BLOCK */
+        .contact-block {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .contact-text { width: 50%; font-size: 20px; }
+        .contact-img {
+            width: 45%;
+            height: 80vh;
+            background: url('https://images.unsplash.com/photo-1554591222-5c1c4a670d92?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0') center/cover no-repeat;
+            border-radius: 12px;
+        }
+
+        /* FORM */
+        form {
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input, textarea {
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        button {
+            padding: 14px;
+            background: #007bff;
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover { background: #005fcc; }
+
+        /* FOOTER */
+        footer {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 900px) {
+
+            .hero h1 { font-size: 38px; }
+            .hero h2 { font-size: 18px; }
+
+            nav {
+                flex-wrap: wrap;
+                gap: 18px;
+                padding: 12px 10px;
+            }
+
+            .grid-3 { grid-template-columns: 1fr; }
+
+            .contact-block {
+                flex-direction: column;
+                height: auto;
+            }
+            .contact-img {
+                width: 100%;
+                height: 300px;
+            }
+            .contact-text {
+                width: 100%;
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="#hero">Início</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+    <div class="hero-content">
+        <h1>W G BAUERMANN LTDA</h1>
+        <h2>Consultoria estratégica em marketing, dados e comunicação para empresas que desejam ampliar sua presença, fortalecer sua marca e tomar decisões baseadas em inteligência real. Ajudamos negócios a crescerem com clareza, precisão e impacto.</h2>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="sobre">
+    <div class="title">Quem Somos de Verdade</div>
+    <p>
+        A W G BAUERMANN LTDA é uma empresa especializada em impulsionar negócios por meio de estratégias claras, modernas e orientadas por dados. Nosso foco está em ajudar marcas a se posicionarem de forma consistente, reduzindo incertezas e potencializando resultados.
+        Combinamos análise profunda, visão criativa e execução prática para transformar desafios em oportunidades concretas. Atuamos lado a lado com nossos clientes, entendendo seus objetivos e traduzindo-os em ações que geram impacto real. Nossa abordagem é transparente, personalizada e orientada para resultados mensuráveis. 
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="servicos">
+    <div class="title">O Que Fazemos por Você</div>
+    <div class="grid-3">
+        <div>
+            <h3>Consultoria Estratégica de Marca</h3>
+            <p>Desenvolvemos narrativas sólidas, posicionamento correto e direcionamentos que fortalecem a identidade da sua marca. Trabalhamos desde a análise de percepção até a definição de estratégias eficazes de comunicação.</p>
+        </div>
+        <div>
+            <h3>Marketing e Comunicação</h3>
+            <p>Criamos planos de marketing completos, com foco em performance e coerência da mensagem. Nossas ações ajudam empresas a alcançar seu público com precisão e relevância.</p>
+        </div>
+        <div>
+            <h3>Consultoria e Inteligência de Dados</h3>
+            <p>Transformamos dados em decisões. Mapeamos padrões, identificamos oportunidades e entregamos insights que otimizam processos, campanhas e estratégias de negócios.</p>
+        </div>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section id="beneficios">
+    <div class="title">Por Que Empresas Escolhem Trabalhar Conosco</div>
+    <div class="grid-3">
+        <div>
+            <h3>Clareza Estratégica</h3>
+            <p>Entregamos diretrizes objetivas e prontas para aplicação, reduzindo custos com tentativas e erros.</p>
+        </div>
+        <div>
+            <h3>Decisões Baseadas em Dados</h3>
+            <p>Nossa análise profunda permite entender o cenário real antes de agir, aumentando a precisão das ações.</p>
+        </div>
+        <div>
+            <h3>Foco em Resultados</h3>
+            <p>Nosso trabalho tem como objetivo gerar impacto direto e mensurável no crescimento do seu negócio.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="processo">
+    <div class="title">Como Conduzimos Nosso Trabalho</div>
+    <div class="grid-3">
+        <div>
+            <h3>1. Diagnóstico</h3>
+            <p>Analisamos sua marca, dados e desafios para identificar exatamente onde atuar.</p>
+        </div>
+        <div>
+            <h3>2. Estratégia</h3>
+            <p>Desenvolvemos um plano claro, objetivo e personalizado para o seu negócio.</p>
+        </div>
+        <div>
+            <h3>3. Ação e Acompanhamento</h3>
+            <p>Implementamos as soluções e acompanhamos cada etapa, garantindo evolução contínua.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT FULL SCREEN -->
+<section id="contato">
+    <div class="title">Fale Conosco</div>
+
+    <div class="contact-block">
+        <div class="contact-text">
+            Entre em contato conosco pelo e-mail:<br><br>
+            <b>contact@wgbauermann.pro</b><br><br>
+            Endereço:<br>
+            Rua Dos Bem-Te-Vis 778, 78556-422 Sinop<br><br>
+            Estamos prontos para impulsionar seu negócio com estratégias inteligentes e ações práticas.  
+            Conte-nos seus objetivos e encontraremos o melhor caminho para torná-los realidade.
+        </div>
+        <div class="contact-img"></div>
+    </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section id="formulario">
+    <div class="title">Quer Saber Como Podemos Ajudar?</div>
+    <p>Preencha o formulário e retornaremos com uma proposta direcionada às necessidades da sua empresa.</p>
+
+    <form>
+        <input type="text" placeholder="Seu nome">
+        <input type="email" placeholder="Seu e-mail">
+        <textarea rows="4" placeholder="Sua mensagem"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 W G BAUERMANN LTDA — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
